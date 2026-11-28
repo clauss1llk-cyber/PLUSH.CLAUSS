@@ -505,3 +505,12 @@
     font-size: 12px;
     line-height: 1.4;
 }
+
+
+
+.main__buscador-boton {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
