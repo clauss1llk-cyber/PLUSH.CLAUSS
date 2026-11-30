@@ -1,29 +1,20 @@
-
 .header {
     background-color: var(--cafe-beige);
     color: var(--negro);
-
     padding: 16px 28px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 24px;
 }
 
-
-/* ===== LOGO ===== */
-
 .header__logo {
-    font-family: 'Jersey 25', sans-serif;
+    font-family: var(--fuente-titulo);
     font-size: 38px;
     font-weight: 400;
     letter-spacing: 1px;
     flex-shrink: 0;
 }
-
-
-/* ===== MENÚ ===== */
 
 .header__menu {
     display: flex;
@@ -32,32 +23,80 @@
     margin-left: auto;
 }
 
-
-/* ===== ENLACES ===== */
-
 .header__enlace {
     color: var(--negro);
     text-decoration: none;
-
-    font-family: Arial, sans-serif;
     font-size: 16px;
     font-weight: bold;
 }
 
-
-/* ===== PERFIL ===== */
-
 .header__perfil {
     display: flex;
     align-items: center;
-    margin-left: 0;
     flex-shrink: 0;
 }
-
-
-/* ===== ÍCONO ===== */
 
 .header__icono {
     width: 52px;
     height: 52px;
+}
+
+.header__hamburguesa {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--negro);
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+    .header {
+        padding: 14px 20px;
+    }
+
+    .header__logo {
+        font-size: 30px;
+    }
+
+    .header__menu {
+        gap: 14px;
+    }
+
+    .header__enlace {
+        font-size: 13px;
+    }
+
+    .header__icono {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .header__logo {
+        margin-right: auto;
+    }
+
+    .header__hamburguesa {
+        display: block;
+    }
+
+    .header__menu {
+        display: none;
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        margin-left: 0;
+    }
+
+    .header__menu--abierto {
+        display: flex;
+    }
 }
