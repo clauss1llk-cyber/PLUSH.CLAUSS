@@ -23,6 +23,8 @@ botones.forEach(boton => {
 });
 
 
+
+
 const buscador = document.querySelector(".main__buscador");
 const productos = document.querySelectorAll(".main__producto");
 const destacados = document.querySelector(".main__destacados");
